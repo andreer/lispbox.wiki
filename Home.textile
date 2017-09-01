@@ -1,3 +1,0 @@
-Welcome to the lispbox wiki!
-
-See the "project page":http://common-lisp.net/projects/lispbox/ on common-lisp.net for downloads and more information (not much).
